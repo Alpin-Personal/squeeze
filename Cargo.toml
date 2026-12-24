@@ -1,0 +1,17 @@
+[package]
+name = "squeeze"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+description = "Compress and decompress files with gzip or Zstandard, with bounded output"
+publish = false
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+flate2 = "1"
+tempfile = "3"
+thiserror = "2"
+zstd = "0.13"
+
+[dev-dependencies]
+proptest = "1"
